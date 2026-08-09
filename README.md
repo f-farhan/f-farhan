@@ -1,6 +1,6 @@
-### Hello, This is Farhan 👋
+### Hello, This is Farhan
 
-I am currently pursuing an Erasmus Mundus Joint master's Degree in Medical Imaging and Applications.
+I am currently working as a Lecturer at Ahsanullah University of Science & Technology, Dhaka, Bangladesh.
 
 <p align="center">
   <a href="https://f-farhan.github.io/"><img src="https://img.icons8.com/color/48/touch-opera.png" height="16"/>Personal Website</a> •
@@ -16,7 +16,7 @@ I am currently pursuing an Erasmus Mundus Joint master's Degree in Medical Imagi
 - 📚 I’m currently learning **Deep learning and Image Processing** 
 - ⚡ Research Interests: **Signal Processing, Medical Imaging, Image Processing, Machine Learning, Applied Artificial Intelligence**
 - 👯 I’m looking to collaborate on **Medical Imaging Projects**
-- 📝 I have a first class B.Sc. degree in **Electrical and Electronic Engineering**
+- 📝 I have a first class B.Sc. degree in **Electrical and Electronic Engineering** and M.Sc. degree in Medical Imaging and Applications.
 - 📫 How to reach me: **<a href="mailto:faisalfarhaaan@gmail.com"><img src="https://img.icons8.com/color/96/000000/email.png" height="16"/>Email</a>** 
 
 
