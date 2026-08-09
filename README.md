@@ -11,12 +11,9 @@ I am currently working as a Lecturer at Ahsanullah University of Science & Techn
 </p>
 
 
-
-- 🔭 I work as a Lecturer at [Ahsanullah University of Science and Technology](https://www.aust.edu/)
-- 📚 I’m currently learning **Deep learning and Image Processing** 
 - ⚡ Research Interests: **Signal Processing, Medical Imaging, Image Processing, Machine Learning, Applied Artificial Intelligence**
-- 👯 I’m looking to collaborate on **Medical Imaging Projects**
-- 📝 I have a first class B.Sc. degree in **Electrical and Electronic Engineering** and M.Sc. degree in Medical Imaging and Applications.
+- 👯 I’m looking to collaborate on **AI for Healthcare Projects**
+- 📝 I have a first class B.Sc. degree in **Electrical and Electronic Engineering** and M.Sc. degree in **Medical Imaging and Applications**.
 - 📫 How to reach me: **<a href="mailto:faisalfarhaaan@gmail.com"><img src="https://img.icons8.com/color/96/000000/email.png" height="16"/>Email</a>** 
 
 
