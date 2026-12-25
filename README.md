@@ -1,6 +1,6 @@
 ### Hello, This is Farhan
 
-I am currently working as a Lecturer at Ahsanullah University of Science & Technology, Dhaka, Bangladesh.
+I am currently working as an Assistant Professor at Ahsanullah University of Science & Technology, Dhaka, Bangladesh.
 
 <p align="center">
   <a href="https://f-farhan.github.io/"><img src="https://img.icons8.com/color/48/touch-opera.png" height="16"/>Personal Website</a> •
